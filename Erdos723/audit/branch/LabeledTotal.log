@@ -1,0 +1,1 @@
+'P723.Branch.Patterns.labeled_total' depends on axioms: [propext, Classical.choice, Quot.sound]

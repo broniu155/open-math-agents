@@ -1,0 +1,1 @@
+'P723.Branch.Patterns.labeled_supports' depends on axioms: [propext, Classical.choice, Quot.sound]

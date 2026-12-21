@@ -1,0 +1,1 @@
+'P723.solution_inj' depends on axioms: [propext, Quot.sound]
