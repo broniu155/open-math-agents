@@ -1,0 +1,2 @@
+'P723.Branch.add_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
