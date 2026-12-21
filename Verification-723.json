@@ -1,0 +1,69 @@
+{
+  "archive": "Erdos723-Lean.zip",
+  "sha256": "a87341294345e40bab3adce9567e1e79e8029dd5764ff2add2459ca7aa284eb4",
+  "bytes": 263035612,
+  "archive_entries": 1636,
+  "checksums_checked": 1635,
+  "ordered_modules_verified_for_import_order": 395,
+  "batch_modules": 13,
+  "frames": 1087,
+  "sides": 4348,
+  "concrete_family_modules": 219,
+  "fresh_source_regeneration": "Generated sources match all 219 family modules, 13 batch closures and the final theorem.",
+  "verification_scope": "Lean 4.33.1 checked the proof modules incrementally in the working project. The independent extraction check verifies hashes, import order and regenerated source text. It does not repeat the complete Lean build.",
+  "recorded_lean_axiom_audits": {
+    "P723.Grid.Cert.six_point_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.Grid.Cert.families_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.Grid.Cert.no_compatible_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.retained_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.parent_six_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.parent_remaining": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.Branch.after_six_points": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.Branch.Patterns.normalized_counts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.Branch.Patterns.pattern_counts": [
+      "propext"
+    ],
+    "P723.Branch.candidate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P723.exactly_forty_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
