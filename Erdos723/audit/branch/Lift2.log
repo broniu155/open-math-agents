@@ -1,0 +1,5 @@
+'P723.Branch.Patterns.slice6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Patterns.slice7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Patterns.slice8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Patterns.slice9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Patterns.slice10' depends on axioms: [propext, Classical.choice, Quot.sound]

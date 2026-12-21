@@ -1,0 +1,7 @@
+'P723.exactly_forty_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Exterior.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Exterior.centralCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Grid.All.collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Grid.All.excluded_on_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Grid.All.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Grid.All.h1_of_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

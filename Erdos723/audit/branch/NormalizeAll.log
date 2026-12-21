@@ -1,0 +1,2 @@
+'P723.Branch.Patterns.from_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Patterns.from_eight' depends on axioms: [propext, Classical.choice, Quot.sound]

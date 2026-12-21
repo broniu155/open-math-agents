@@ -1,0 +1,2 @@
+'P723.Branch.seven_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.eight_total' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'P723.Matrix.readArray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Matrix.digit' depends on axioms: [propext, Classical.choice, Quot.sound]

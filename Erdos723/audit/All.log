@@ -1,0 +1,2 @@
+'P723.Grid.All.collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Grid.Excludes.impossible' depends on axioms: [propext]

@@ -1,0 +1,10 @@
+*.olean
+*.olean.*
+*.ilean
+*.trace
+__pycache__/
+Erdos723/grid/Batch??.lean
+Erdos723/Family[0-9][0-9][0-9][0-9].lean
+Erdos723/replay/
+Erdos723/kernel-progress/
+Erdos723/.regenerate-*/

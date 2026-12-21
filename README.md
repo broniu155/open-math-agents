@@ -12,6 +12,26 @@ The six-point result is one part of a reduction in the order-at-most-11 variant 
 
 [Exactly42.lean](Exactly42.lean) contains the full support classification. In the Mathlib environment pinned by formal-conjectures at commit 9097e2f90e66, run `lake env lean Exactly42.lean`. The final declarations are `P723.columns_classified` and `P723.exactly_forty_two`. See [the axiom report](Exactly42.log).
 
+## Reproducing the verification
+
+The complete [six-point proof](Erdos723/SixPoint.lean) is distributed as Lean sources and deterministic generators for the large finite certificates. [Exclusion.lean](Erdos723/Exclusion.lean) gives the stronger assertion about [42 retained columns](Erdos723/Retained.lean). [UpstreamFinal.lean](Erdos723/upstream/UpstreamFinal.lean) applies the result to R3.H1. The [six-point](Erdos723/audit/SixPoint.log), [stronger result](Erdos723/audit/Exclusion.log) and [parent](Erdos723/audit/UpstreamFinal.log) axiom reports list only `propext`, `Classical.choice` and `Quot.sound`.
+
+Clone this branch into a directory named `research723` inside the pinned formal-conjectures project. Run the following from that project root with Python 3.11 or later and a working Rust 2021 compiler and linker. The generation step uses only Python's standard library and standalone Rust. It verifies the SHA-256 manifest before installing the reconstructed files. All generated inputs are checked again by Lean.
+
+```sh
+git clone --single-branch --branch research/erdos-723-six-point --depth 1 https://github.com/broniu155/open-math-agents.git research723
+python research723/Erdos723/regenerate.py
+python research723/Erdos723/replay_audit.py
+lake env python research723/Erdos723/check.py
+lake env python research723/Erdos723/check_support.py
+```
+
+The full sequential Lean check can take days. The [detailed guide](Erdos723/README.md) also describes staged and parallel checking. For the parallel route, use `--stage patterns` followed by `fullcheck.py --jobs 2` so that the extension modules are available. For the optional comparison with Left to Solve, supply the matching prior `OMAReductions` modules and run `lake env python research723/Erdos723/check_parent.py`.
+
+### The two remaining cases
+
+[Distinct.lean](Erdos723/branch/Distinct.lean) checks five seven-point patterns and ten eight-point patterns. Their normalized completion counts are 3,144 and 5,006 before quotienting by stabilizers. [Encode.lean](Erdos723/branch/Encode.lean) and [Link.lean](Erdos723/branch/Link.lean) connect an arbitrary support to the pattern enumeration, with [axioms recorded here](Erdos723/audit/branch/Link.log). [NormalizeAll.lean](Erdos723/branch/NormalizeAll.lean) lifts each relabeling to all 19 support labels and proves that every candidate in these branches has one of the listed patterns after relabeling. See [the two axiom reports](Erdos723/audit/branch/NormalizeAll.log). The extension files are checked after the original 395-module snapshot. These results do not exclude all extensions in the two remaining cases.
+
 ## Proof record
 
 The completed six-point verification covers 9,664 matching inputs, 1,087 frames and 4,348 frame-side choices. The family tables contain 1,182,257 entries and 481,569,524 cross-family pairs, with multiplicity.

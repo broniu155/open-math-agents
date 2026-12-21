@@ -1,0 +1,2 @@
+'P723.Branch.searched04' depends on axioms: [propext]
+'P723.Branch.ok04_512' depends on axioms: [propext]

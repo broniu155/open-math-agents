@@ -1,0 +1,2 @@
+'P723.same_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.upstream_of_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

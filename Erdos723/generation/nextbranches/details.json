@@ -1,0 +1,580 @@
+[
+ {
+  "shape": 0,
+  "points": 6,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    10,
+    11,
+    14
+   ],
+   [
+    10,
+    12,
+    13
+   ]
+  ],
+  "stabilizer": 96,
+  "normalized": 0,
+  "classes": 0,
+  "labelled": 0,
+  "match_pairs": 0,
+  "no_duplicate": 0,
+  "solvable": 0,
+  "fillings": 0
+ },
+ {
+  "shape": 1,
+  "points": 6,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    11,
+    14,
+    15
+   ],
+   [
+    12,
+    13,
+    15
+   ]
+  ],
+  "stabilizer": 16,
+  "normalized": 672,
+  "classes": 42,
+  "labelled": 32256,
+  "match_pairs": 9664,
+  "no_duplicate": 9664,
+  "solvable": 743,
+  "fillings": 1087
+ },
+ {
+  "shape": 2,
+  "points": 7,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    10,
+    11,
+    14
+   ],
+   [
+    10,
+    12,
+    15
+   ]
+  ],
+  "stabilizer": 4,
+  "normalized": 244,
+  "classes": 61,
+  "labelled": 46848,
+  "match_pairs": 20222,
+  "no_duplicate": 15261,
+  "solvable": 2455,
+  "fillings": 3379
+ },
+ {
+  "shape": 3,
+  "points": 7,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    10,
+    11,
+    15
+   ],
+   [
+    12,
+    13,
+    15
+   ]
+  ],
+  "stabilizer": 2,
+  "normalized": 764,
+  "classes": 382,
+  "labelled": 293376,
+  "match_pairs": 120523,
+  "no_duplicate": 84054,
+  "solvable": 13740,
+  "fillings": 18766
+ },
+ {
+  "shape": 4,
+  "points": 7,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    11,
+    14,
+    15
+   ],
+   [
+    12,
+    13,
+    16
+   ]
+  ],
+  "stabilizer": 8,
+  "normalized": 552,
+  "classes": 76,
+  "labelled": 52992,
+  "match_pairs": 30118,
+  "no_duplicate": 21657,
+  "solvable": 2876,
+  "fillings": 4489
+ },
+ {
+  "shape": 5,
+  "points": 7,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    15
+   ],
+   [
+    9,
+    14,
+    16
+   ],
+   [
+    11,
+    14,
+    15
+   ]
+  ],
+  "stabilizer": 6,
+  "normalized": 1140,
+  "classes": 190,
+  "labelled": 145920,
+  "match_pairs": 52077,
+  "no_duplicate": 52077,
+  "solvable": 6513,
+  "fillings": 8494
+ },
+ {
+  "shape": 6,
+  "points": 7,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    15
+   ],
+   [
+    10,
+    11,
+    16
+   ],
+   [
+    10,
+    13,
+    15
+   ]
+  ],
+  "stabilizer": 4,
+  "normalized": 444,
+  "classes": 111,
+  "labelled": 85248,
+  "match_pairs": 43124,
+  "no_duplicate": 31286,
+  "solvable": 3142,
+  "fillings": 3687
+ },
+ {
+  "shape": 7,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    10,
+    11,
+    15
+   ],
+   [
+    10,
+    12,
+    16
+   ]
+  ],
+  "stabilizer": 8,
+  "normalized": 248,
+  "classes": 31,
+  "labelled": 23808,
+  "match_pairs": 12733,
+  "no_duplicate": 8016,
+  "solvable": 2129,
+  "fillings": 2918
+ },
+ {
+  "shape": 8,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    10,
+    11,
+    15
+   ],
+   [
+    10,
+    13,
+    16
+   ]
+  ],
+  "stabilizer": 4,
+  "normalized": 354,
+  "classes": 98,
+  "labelled": 67968,
+  "match_pairs": 42488,
+  "no_duplicate": 31628,
+  "solvable": 7092,
+  "fillings": 10999
+ },
+ {
+  "shape": 9,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    10,
+    11,
+    15
+   ],
+   [
+    10,
+    14,
+    16
+   ]
+  ],
+  "stabilizer": 4,
+  "normalized": 392,
+  "classes": 98,
+  "labelled": 75264,
+  "match_pairs": 38836,
+  "no_duplicate": 22542,
+  "solvable": 5947,
+  "fillings": 8203
+ },
+ {
+  "shape": 10,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    10,
+    11,
+    15
+   ],
+   [
+    11,
+    14,
+    16
+   ]
+  ],
+  "stabilizer": 2,
+  "normalized": 888,
+  "classes": 444,
+  "labelled": 340992,
+  "match_pairs": 160808,
+  "no_duplicate": 121436,
+  "solvable": 26720,
+  "fillings": 36334
+ },
+ {
+  "shape": 11,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    14
+   ],
+   [
+    10,
+    11,
+    15
+   ],
+   [
+    12,
+    13,
+    16
+   ]
+  ],
+  "stabilizer": 2,
+  "normalized": 582,
+  "classes": 291,
+  "labelled": 223488,
+  "match_pairs": 127012,
+  "no_duplicate": 91665,
+  "solvable": 21776,
+  "fillings": 32979
+ },
+ {
+  "shape": 12,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    15
+   ],
+   [
+    9,
+    14,
+    16
+   ],
+   [
+    10,
+    11,
+    16
+   ]
+  ],
+  "stabilizer": 4,
+  "normalized": 554,
+  "classes": 146,
+  "labelled": 106368,
+  "match_pairs": 60066,
+  "no_duplicate": 44581,
+  "solvable": 5921,
+  "fillings": 6845
+ },
+ {
+  "shape": 13,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    15
+   ],
+   [
+    10,
+    11,
+    16
+   ],
+   [
+    10,
+    12,
+    14
+   ]
+  ],
+  "stabilizer": 16,
+  "normalized": 352,
+  "classes": 30,
+  "labelled": 16896,
+  "match_pairs": 16536,
+  "no_duplicate": 9690,
+  "solvable": 1391,
+  "fillings": 1771
+ },
+ {
+  "shape": 14,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    15
+   ],
+   [
+    10,
+    11,
+    16
+   ],
+   [
+    10,
+    14,
+    15
+   ]
+  ],
+  "stabilizer": 4,
+  "normalized": 372,
+  "classes": 93,
+  "labelled": 71424,
+  "match_pairs": 44366,
+  "no_duplicate": 25470,
+  "solvable": 5250,
+  "fillings": 7606
+ },
+ {
+  "shape": 15,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    15
+   ],
+   [
+    10,
+    13,
+    15
+   ],
+   [
+    11,
+    14,
+    16
+   ]
+  ],
+  "stabilizer": 2,
+  "normalized": 640,
+  "classes": 320,
+  "labelled": 245760,
+  "match_pairs": 135928,
+  "no_duplicate": 95880,
+  "solvable": 21737,
+  "fillings": 31348
+ },
+ {
+  "shape": 16,
+  "points": 8,
+  "triples": [
+   [
+    9,
+    11,
+    13
+   ],
+   [
+    9,
+    12,
+    15
+   ],
+   [
+    10,
+    13,
+    16
+   ],
+   [
+    12,
+    14,
+    16
+   ]
+  ],
+  "stabilizer": 8,
+  "normalized": 624,
+  "classes": 88,
+  "labelled": 59904,
+  "match_pairs": 35047,
+  "no_duplicate": 19186,
+  "solvable": 4508,
+  "fillings": 6881
+ }
+]

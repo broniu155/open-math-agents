@@ -1,0 +1,5 @@
+UpstreamFinal.lean:6:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'P723.parent_six_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.parent_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

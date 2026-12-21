@@ -1,0 +1,3 @@
+'P723.Matrix.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Matrix.inPool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Matrix.depicts_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
