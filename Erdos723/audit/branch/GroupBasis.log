@@ -1,0 +1,2 @@
+'P723.Branch.Patterns.action_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Patterns.all_actions' depends on axioms: [propext, Classical.choice, Quot.sound]

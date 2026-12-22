@@ -36,6 +36,17 @@ The full sequential Lean check can take days. The [detailed guide](Erdos723/READ
 
 [Partition.lean](Erdos723/branch/Partition.lean) shows that each support contributes once. [Weights.lean](Erdos723/branch/Weights.lean) proves that relabeling preserves the number of completions of a fixed inner pattern. [Labeled.lean](Erdos723/branch/Labeled.lean) gives exactly **624,384** seven-point and **1,231,872** eight-point supports on the original labels. [LabelsSix.lean](Erdos723/branch/LabelsSix.lean) establishes **32,256** for six points. [LabeledTotal.lean](Erdos723/branch/LabeledTotal.lean) proves that these exhaust the **1,888,512** labeled supports satisfying validity, the central triple and exactly four inner triples. See [the axiom report](Erdos723/audit/branch/LabeledTotal.log). These are support counts before matching and exterior conditions.
 
+### Exterior search for seven and eight points
+
+The [replay program](Erdos723/generation/extension723/README.md) checks both remaining branches by enumeration. For every compatible pair of six-column families it tests both possible sides for the auxiliary columns. The reduction requires six distinct choices on one side.
+
+| Occupied points | Support representatives | Filled frames | Compatible pairs | Largest number of auxiliary choices | Surviving frames |
+|---|---:|---:|---:|---:|---:|
+| 7 | 820 | 38,815 | 42 | 1 | 0 |
+| 8 | 1,639 | 145,884 | 134 | 2 | 0 |
+
+The [counts](Erdos723/generation/extension723/counts.json) are computational evidence for the two exclusions. Formal verification of the full searches remains open. Lean checks explicit examples satisfying the retained-column conditions for [seven points](Erdos723/branch/Retained7.lean) and [eight points](Erdos723/branch/Retained8.lean). These examples show why the extra condition in R3 matters. [GroupBasis.lean](Erdos723/branch/GroupBasis.lean) proves that the explicit permutation family accounts for every relabeling preserving the support geometry.
+
 ## Proof record
 
 The completed six-point verification covers 9,664 matching inputs, 1,087 frames and 4,348 frame-side choices. The family tables contain 1,182,257 entries and 481,569,524 cross-family pairs, with multiplicity.
