@@ -8,6 +8,6 @@ The [reduction](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.
 
 1. At most 42 support classes suffice for the six-point case.
 2. The [extraction proof](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H2.lean) takes the specified columns to an admissible support.
-3. There exist 42 valid inequivalent witnesses, each with no extension to the retained columns. Producing a checker-sized certificate for this step is still open.
+3. There exist 42 valid inequivalent witnesses, each with no extension to the retained columns. [Witnesses.lean](../Erdos723/branch/Witnesses.lean) proves the exact third proposition using the modular archive. Its [axiom report](../Erdos723/audit/branch/Witnesses.log) lists only the three standard axioms. Producing a checker-sized certificate for this step is still open.
 
 The reduction and extraction proof passed local lint and Lean with the official guard and the parent staged as a dependency. See the [reduction log](audit/reduction.log) and [extraction log](audit/child2.log). No file in this directory establishes upstream acceptance.
