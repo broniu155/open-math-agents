@@ -6,7 +6,7 @@ This directory records a **proposed further reduction** of the six-point step un
 
 The [reduction](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.lean) joins three statements via a finite pigeonhole argument. The numbering below is local to this proposed split.
 
-1. At most 42 support classes suffice for the six-point case.
+1. The [classification](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H1.lean) proves that at most 42 support classes suffice. Four local uses of `Finset.decidableDforallFinset` keep the checks over the given finite sets under the full upstream imports. The [Lean and guard log](audit/child1.log) includes style suggestions about `letI`. The proof passed with only the three standard axioms.
 2. The [extraction proof](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H2.lean) takes the specified columns to an admissible support.
 3. There exist 42 valid inequivalent witnesses, each with no extension to the retained columns. [Witnesses.lean](../Erdos723/branch/Witnesses.lean) proves the exact third proposition using the modular archive. Its [axiom report](../Erdos723/audit/branch/Witnesses.log) lists only the three standard axioms. Producing a checker-sized certificate for this step is still open.
 
