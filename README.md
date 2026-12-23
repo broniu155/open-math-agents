@@ -47,6 +47,16 @@ The [replay program](Erdos723/generation/extension723/README.md) checks both rem
 
 The [counts](Erdos723/generation/extension723/counts.json) are computational evidence for the two exclusions. Formal verification of the full searches remains open. Lean checks explicit examples satisfying the retained-column conditions for [seven points](Erdos723/branch/Retained7.lean) and [eight points](Erdos723/branch/Retained8.lean). These examples show why the extra condition in R3 matters. [GroupBasis.lean](Erdos723/branch/GroupBasis.lean) proves that the explicit permutation family accounts for every relabeling preserving the support geometry.
 
+### Lean checks for the remaining exclusions
+
+[AuxComplete](Erdos723/branch/AuxComplete.lean) proves that the recorded list contains **352 tests** and that every test admits at most two individual columns with the specified heavy row meeting each of its 42 columns exactly once. The proof even allows arbitrary column sizes. The enumeration supplied 84 tests for seven points and 268 for eight points. Each compatible pair supplies two choices of the remaining side. See [the axiom report](Erdos723/audit/branch/AuxComplete.log) and the [certificate generator](Erdos723/generation/extension723/generate_aux.py).
+
+[AuxResult](Erdos723/branch/AuxResult.lean) derives R3.H2 and R3.H3 **conditionally**. [AuxMatch](Erdos723/branch/AuxMatch.lean) defines the remaining requirements. Every eligible 30-column arrangement must admit a numbering in the frame tables. Every compatible pair on a listed frame must be represented by the recorded tests for either remaining side. Both coverage arguments still need formal proof. The Rust enumeration alone does not establish them in Lean.
+
+Run `check_support.py` as above. After `check_parent.py`, run `lake env python research723/Erdos723/check_support.py --parent-only` to verify the upstream statements. The new sources and logs are included in [SUPPORT-SHA256SUMS](Erdos723/SUPPORT-SHA256SUMS).
+
+See [H1](H1/README.md) for the separate checker preparation of the six-point proof.
+
 ## Proof record
 
 The completed six-point verification covers 9,664 matching inputs, 1,087 frames and 4,348 frame-side choices. The family tables contain 1,182,257 entries and 481,569,524 cross-family pairs, with multiplicity.

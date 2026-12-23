@@ -1,0 +1,13 @@
+# Checker preparation for R3.H1
+
+The full six-point proof is in [Erdos723](../Erdos723/UpstreamFinal.lean) with its [Lean axiom report](../Erdos723/audit/UpstreamFinal.log). The direct dependency tree includes 353 files with 477,663,419 bytes of Lean source. Concatenating those sources would exceed even the 4 MiB exception to the 512 KiB submission limit.
+
+This directory records a **proposed further reduction** of the six-point step under [PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300), commit `a7473605f01acbe9176679f7ccf215ea0cabbbed`. Files here are staged locally. For the checker, the parent must be on upstream main before its children are eligible. The corresponding rule applies again after each additional reduction.
+
+The [reduction](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.lean) joins three statements via a finite pigeonhole argument. The numbering below is local to this proposed split.
+
+1. At most 42 support classes suffice for the six-point case.
+2. The [extraction proof](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H2.lean) takes the specified columns to an admissible support.
+3. There exist 42 valid inequivalent witnesses, each with no extension to the retained columns. Producing a checker-sized certificate for this step is still open.
+
+The reduction and extraction proof passed local lint and Lean with the official guard and the parent staged as a dependency. See the [reduction log](audit/reduction.log) and [extraction log](audit/child2.log). No file in this directory establishes upstream acceptance.

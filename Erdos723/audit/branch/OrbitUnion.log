@@ -1,0 +1,2 @@
+'P723.Branch.Patterns.one_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Patterns.normalized_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]

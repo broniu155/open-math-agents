@@ -1,0 +1,2 @@
+'P723.Branch.Auxiliary.recorded_count' depends on axioms: [propext]
+'P723.Branch.Auxiliary.recorded_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
