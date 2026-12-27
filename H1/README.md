@@ -1,3 +1,11 @@
+## Audit of the range split
+
+The third point on the triple through 3 and 10 depends on the labels. [Bands](../Erdos723/ranges27/Bands.lean) certifies all 126 witnesses. Every support class has a normalized representative in **each** of the three ranges. [Overlap](local/Overlap.lean) proves each proposed range equivalent to the full nonextension claim without importing the exclusion certificates. The submitted reduction remains valid. The 14–14–14 count for the original ranges only describes the selected representatives.
+
+[MinSplit](local/MinSplit.lean) is a **local** Lean reduction of the first range. For each normalized support it minimizes the sum over triples of the cube of the sum of squared point labels, among equivalent normalized supports. It splits these minima at 3,238,290,717 and 3,248,135,733. The same minimum applies throughout a class. The three hypotheses use 1,830, 1,849 and 1,830 characters. Their standalone exclusion proofs remain open.
+
+From the Erdos723 directory, run `python ranges27/stats.py` to reproduce [the computed distribution](../Erdos723/ranges27/min.csv). The 42 minima are distinct and each interval gets 14 classes in this enumeration. The Lean proof of the reduction does not require the computed distribution. Run `check_support.py` before replaying `H1/check_ranges.py`.
+
 # Checker preparation for R3.H1
 
 ## December 27 submissions

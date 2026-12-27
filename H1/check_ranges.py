@@ -10,5 +10,5 @@ old = os.environ.get("LEAN_PATH","").split(os.pathsep)
 os.environ["LEAN_PATH"] = os.pathsep.join([str(local),str(main)] +
                                          [str(Path(p).resolve()) for p in old if p])
 os.chdir(local)
-for name in ("Canonical", "Balanced", "Ranges"):
+for name in ("Canonical", "Balanced", "Overlap", "MinSplit", "Ranges"):
     subprocess.run(["lean","-j1","-o",name+".olean",name+".lean"],check=True)

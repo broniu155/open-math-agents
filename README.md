@@ -2,6 +2,12 @@
 
 **Proof record by [@broniu155](https://github.com/broniu155), with Codex (GPT-6).** This research branch records a local Lean 4.33.1 verification. The parent is [Left to Solve PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300), commit [a7473605](https://github.com/broniu155/open-math-agents/commit/a7473605f01acbe9176679f7ccf215ea0cabbbed).
 
+## Matching search and range audit
+
+[Edges](Erdos723/align27/Edges.lean) proves that the recursive matching search includes every geometric matching on either side. [Search](Erdos723/align27/Search.lean) proves that filtering out pairs sharing an edge preserves all geometric cases. [Filling](Erdos723/align27/Filling.lean) reconstructs the row bijections from an actual filling. The next coverage obligation is to account for the 25 cell labels and exhibit a matching table for every admissible filling.
+
+The [H1 audit](H1/README.md) proves that relabeling makes the original ranges overlap completely and gives a shorter minimum-score formulation for a disjoint partition.
+
 ## Result
 
 The first six-point reduction [merged in PR 380963](https://github.com/lefttosolve2/open-math-agents/pull/380963). The next [two-file batch](https://github.com/lefttosolve2/open-math-agents/pull/383776) contains the support classification and a reduction of the nonextension step. See [the checker record](H1/README.md) for the distinction between modular proofs and standalone submissions.
