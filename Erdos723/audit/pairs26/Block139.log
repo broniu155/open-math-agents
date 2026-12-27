@@ -1,0 +1,6 @@
+'P723.Branch.Pairs.Frame139.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Pairs.Frame140.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Pairs.Frame141.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Pairs.Frame142.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Pairs.Frame143.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Pairs.Block139.checked' depends on axioms: [propext, Classical.choice, Quot.sound]

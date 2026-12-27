@@ -15,6 +15,8 @@ for line in Path('SUPPORT-SHA256SUMS').read_text(encoding='utf-8').splitlines():
     digest,name=line.split('  ',1)
     if hashlib.sha256(Path(name).read_bytes()).hexdigest()!=digest:
         raise ValueError('Modified proof source: '+name)
+    if name in ('pairs26/Hits.lean','pairs26/Remaining.lean'):
+        continue  # The generated proof modules are checked by check_hits.py.
     upstream=name in ('branch/AuxScreen.lean','branch/AuxResult.lean','branch/OrbitCover.lean')
     if name.endswith('.lean') and upstream==args.parent_only:
         subprocess.run(['lean','-j1','-o',name[:-5]+'.olean',name],check=True)

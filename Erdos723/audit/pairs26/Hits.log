@@ -1,0 +1,2 @@
+'P723.Branch.Pairs.frame_count' does not depend on any axioms
+'P723.Branch.Pairs.hits_covered' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'P723.range_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.range_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.range_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.all_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]

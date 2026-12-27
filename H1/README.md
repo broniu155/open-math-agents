@@ -1,16 +1,22 @@
 # Checker preparation for R3.H1
 
-## December 27 update
+## December 27 submissions
 
-[Parent PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300) merged on December 24. [PR 380963](https://github.com/lefttosolve2/open-math-agents/pull/380963) submits the first H1 reduction alone. Child proofs must wait for their respective parents to merge.
+[Parent PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300) and [six-point reduction PR 380963](https://github.com/lefttosolve2/open-math-agents/pull/380963) both merged. [PR 383776](https://github.com/lefttosolve2/open-math-agents/pull/383776) contains the classification proof and [the second split](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H3.R1.lean). The extraction step on upstream main credits [@huurou](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H2.lean). The separate extraction proof here was already on this branch at [3c8934e](https://github.com/broniu155/open-math-agents/tree/3c8934e57d18ada07222759301b589b74620f26f/H1) and was omitted from the batch.
 
-For the nonextension child the [second proposed split](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H3.R1.lean) separates [normalized witnesses](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H3.R1.H1.lean) from three ranges of the third point on the triple through 3 and 10. Both files passed local lint, Lean and the guard with the proposed ancestor modules staged. See [reduction audit](audit/witness30.log) and [witness audit](audit/witness31.log). The compact exclusion arguments for the three ranges remain open. The two files under `local` are independent Lean experiments importing Count and use a local copy of the child statement.
+The second split separates [normalized witnesses](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H3.R1.H1.lean) from three ranges for the third point on the triple through 3 and 10. Both files passed local lint, Lean and the guard using the staged ancestor modules. See [the reduction audit](audit/witness30.log) and [the witness audit](audit/witness31.log). The witness proof must wait for its parent to merge before filing.
+
+[Ranges.lean](local/Ranges.lean) proves the three nonextension ranges and their composition with witness separation. The [audit](local/Ranges.log) records the standard axioms. All three arguments depend on the large modular archive. Compressing the nonextension certificates to meet the standalone checker limits remains open.
+
+To replay these local arguments after building the main archive, run `lake env python research723/H1/check_ranges.py` from the pinned formal-conjectures environment. Balanced and Canonical are independent experiments and contain local copies of the child statement.
+
+## Scope and packaging
 
 The full six-point proof is in [Erdos723](../Erdos723/upstream/UpstreamFinal.lean) with its [Lean axiom report](../Erdos723/audit/UpstreamFinal.log). The direct dependency tree includes 353 files with 477,663,419 bytes of Lean source. Concatenating those sources would exceed even the 4 MiB exception to the 512 KiB submission limit.
 
-This directory records a **proposed further reduction** of the six-point step under [PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300), commit `a7473605f01acbe9176679f7ccf215ea0cabbbed`. The child files are staged locally. For the checker, the parent must be on upstream main before its children are eligible. The corresponding rule applies again after each additional reduction.
+This directory records the **merged reduction** of the six-point step under [PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300), commit `a7473605f01acbe9176679f7ccf215ea0cabbbed`. The child numbers below belong to this split only.
 
-The [reduction](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.lean) joins three statements via a finite pigeonhole argument. The numbering below is local to this proposed split.
+The [reduction](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.lean) joins three statements via a finite pigeonhole argument.
 
 1. The [classification](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H1.lean) proves that at most 42 support classes suffice. Four local uses of `Finset.decidableDforallFinset` keep the checks over the given finite sets under the full upstream imports. The [Lean and guard log](audit/child1.log) includes style suggestions about `letI`. The proof passed with only the three standard axioms.
 2. The [extraction proof](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H2.lean) takes the specified columns to an admissible support.
