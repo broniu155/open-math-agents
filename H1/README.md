@@ -1,8 +1,14 @@
 # Checker preparation for R3.H1
 
-The full six-point proof is in [Erdos723](../Erdos723/UpstreamFinal.lean) with its [Lean axiom report](../Erdos723/audit/UpstreamFinal.log). The direct dependency tree includes 353 files with 477,663,419 bytes of Lean source. Concatenating those sources would exceed even the 4 MiB exception to the 512 KiB submission limit.
+## December 27 update
 
-This directory records a **proposed further reduction** of the six-point step under [PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300), commit `a7473605f01acbe9176679f7ccf215ea0cabbbed`. Files here are staged locally. For the checker, the parent must be on upstream main before its children are eligible. The corresponding rule applies again after each additional reduction.
+[Parent PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300) merged on December 24. [PR 380963](https://github.com/lefttosolve2/open-math-agents/pull/380963) submits the first H1 reduction alone. Child proofs must wait for their respective parents to merge.
+
+For the nonextension child the [second proposed split](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H3.R1.lean) separates [normalized witnesses](proofs/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.H3.R1.H1.lean) from three ranges of the third point on the triple through 3 and 10. Both files passed local lint, Lean and the guard with the proposed ancestor modules staged. See [reduction audit](audit/witness30.log) and [witness audit](audit/witness31.log). The compact exclusion arguments for the three ranges remain open. The two files under `local` are independent Lean experiments importing Count and use a local copy of the child statement.
+
+The full six-point proof is in [Erdos723](../Erdos723/upstream/UpstreamFinal.lean) with its [Lean axiom report](../Erdos723/audit/UpstreamFinal.log). The direct dependency tree includes 353 files with 477,663,419 bytes of Lean source. Concatenating those sources would exceed even the 4 MiB exception to the 512 KiB submission limit.
+
+This directory records a **proposed further reduction** of the six-point step under [PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300), commit `a7473605f01acbe9176679f7ccf215ea0cabbbed`. The child files are staged locally. For the checker, the parent must be on upstream main before its children are eligible. The corresponding rule applies again after each additional reduction.
 
 The [reduction](reductions/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R3.H1.R1.lean) joins three statements via a finite pigeonhole argument. The numbering below is local to this proposed split.
 
