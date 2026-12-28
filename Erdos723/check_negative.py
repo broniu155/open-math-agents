@@ -36,6 +36,7 @@ for name, expected in hashes('SUPPORT-SHA256SUMS').items():
         raise ValueError('Modified support file: '+name)
 if args.parent_only:
     check('negative27/Result')
+    check('cover28/Result')
 else:
     blocks = hashes('negative27/BLOCK-SHA256SUMS')
     with tempfile.TemporaryDirectory(dir=root) as tmp:
@@ -57,3 +58,5 @@ else:
                 check('negative27/'+dest.stem)
 
 
+
+            check('cover28/Example')

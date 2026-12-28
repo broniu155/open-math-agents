@@ -2,6 +2,14 @@
 
 **Proof record by [@broniu155](https://github.com/broniu155), with Codex (GPT-6).** This research branch records a local Lean 4.33.1 verification. The parent is [Left to Solve PR 300300](https://github.com/lefttosolve2/open-math-agents/pull/300300), commit [a7473605](https://github.com/broniu155/open-math-agents/commit/a7473605f01acbe9176679f7ccf215ea0cabbbed).
 
+## Explicit support sets and 25-cell search
+
+[Sets](Erdos723/cover28/Sets.lean) exhibits the 820 and 1,639 supports and proves that each class occurs once. [Coverage](Erdos723/cover28/Coverage.lean) puts the sides in a fixed order, even when the relabeling swaps them. It uses [Labels](Erdos723/cover28/Labels.lean), the exact [board enumeration](Erdos723/cover28/Enumerate.lean) and [reconstruction](Erdos723/cover28/Rebuild.lean). The [first S364 frame](Erdos723/cover28/Example.lean) passes the executable readback test.
+
+[Result](Erdos723/cover28/Result.lean) proves the original H2 and H3 **conditionally**. What remains is to supply tables for every enumerated board and to finish the negative checks. No geometric configuration or relabeling appears in the hypotheses. The previous instructions for check_support.py and check_negative.py now also replay these proofs.
+
+This is the order-at-most-11 variant. No general prime-power theorem follows from this case alone.
+
 ## First 151 negative frames
 
 [Result.lean](Erdos723/negative27/Result.lean) and its [axiom report](Erdos723/audit/negative27/Result.log) connect two new batches to the original H2 and H3. Each frame is checked for complete family lists and all six incompatibility conditions. [Exact.lean](Erdos723/align27/Exact.lean) verifies that for a side of size 2k the recursive enumeration produces exactly all valid k-edge matchings. The 173 frames with compatible pairs were checked in a separate run. These proofs are conditional on coverage of the generated frame lists and the rest of the negative checks.

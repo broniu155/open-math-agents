@@ -1,0 +1,2 @@
+'P723.Branch.Pairs.seven_of_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Pairs.eight_of_tables' depends on axioms: [propext, Classical.choice, Quot.sound]

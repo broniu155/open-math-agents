@@ -1,0 +1,2 @@
+'P723.Branch.Patterns.Sets.seven_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P723.Branch.Patterns.Sets.eight_full' depends on axioms: [propext, Classical.choice, Quot.sound]
