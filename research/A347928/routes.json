@@ -1,0 +1,1283 @@
+{
+  "oeis-a065075": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 0,
+    "paths": {
+      "oeis-a065075.R1.H1": {},
+      "oeis-a065075.R1.H2": {},
+      "oeis-a065075": {
+        "oeis-a065075.R1": [
+          "oeis-a065075.R1.H1",
+          "oeis-a065075.R1.H2"
+        ]
+      }
+    },
+    "leaves": [],
+    "states": {
+      "oeis-a065075.R1.H1": "open",
+      "oeis-a065075.R1.H2": "open",
+      "oeis-a065075": "open"
+    }
+  },
+  "oeis-a261176": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 0,
+    "paths": {
+      "oeis-a261176.R1.H1": {},
+      "oeis-a261176.R1.H2.R1.H1": {},
+      "oeis-a261176.R1.H2.R1.H2": {},
+      "oeis-a261176.R1.H2": {
+        "oeis-a261176.R1.H2.R1": []
+      },
+      "oeis-a261176.R1.H3": {},
+      "oeis-a261176.R2.H1": {},
+      "oeis-a261176.R2.H2.R1.H1": {},
+      "oeis-a261176.R2.H2.R1.H2": {},
+      "oeis-a261176.R2.H2.R1.H3": {},
+      "oeis-a261176.R2.H2": {
+        "oeis-a261176.R2.H2.R1": [
+          "oeis-a261176.R2.H2.R1.H2",
+          "oeis-a261176.R2.H2.R1.H3"
+        ]
+      },
+      "oeis-a261176": {
+        "oeis-a261176.R1": [
+          "oeis-a261176.R1.H3"
+        ],
+        "oeis-a261176.R2": [
+          "oeis-a261176.R2.H2.R1.H2",
+          "oeis-a261176.R2.H2.R1.H3"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a261176.R1.H3"
+    ],
+    "states": {
+      "oeis-a261176.R1.H1": "proved",
+      "oeis-a261176.R1.H2": "proved",
+      "oeis-a261176.R1.H2.R1.H1": "proved",
+      "oeis-a261176.R1.H2.R1.H2": "proved",
+      "oeis-a261176.R1.H3": "open",
+      "oeis-a261176.R2.H1": "proved",
+      "oeis-a261176.R2.H2": "open",
+      "oeis-a261176.R2.H2.R1.H1": "proved",
+      "oeis-a261176.R2.H2.R1.H2": "open",
+      "oeis-a261176.R2.H2.R1.H3": "open",
+      "oeis-a261176": "open"
+    }
+  },
+  "oeis-a262922": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 0,
+    "paths": {
+      "oeis-a262922.R1.H1.R1.H1": {},
+      "oeis-a262922.R1.H1.R1.H2.R1.H1": {},
+      "oeis-a262922.R1.H1.R1.H2.R1.H2": {},
+      "oeis-a262922.R1.H1.R1.H2": {
+        "oeis-a262922.R1.H1.R1.H2.R1": []
+      },
+      "oeis-a262922.R1.H1.R2.H1": {},
+      "oeis-a262922.R1.H1.R2.H2": {},
+      "oeis-a262922.R1.H1.R2.H3": {},
+      "oeis-a262922.R1.H1": {
+        "oeis-a262922.R1.H1.R1": [],
+        "oeis-a262922.R1.H1.R2": []
+      },
+      "oeis-a262922.R1.H2.R1.H1": {},
+      "oeis-a262922.R1.H2.R1.H2.R1.H1": {},
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H1": {},
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1": {},
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2": {},
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R2.H1": {},
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R2.H2": {},
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2": {
+        "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1": [
+          "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+          "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2"
+        ],
+        "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R2": [
+          "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R2.H1",
+          "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R2.H2"
+        ]
+      },
+      "oeis-a262922.R1.H2.R1.H2.R1.H2": {
+        "oeis-a262922.R1.H2.R1.H2.R1.H2.R1": [
+          "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+          "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R1.H2.R1.H2.R2.H1": {},
+      "oeis-a262922.R1.H2.R1.H2.R2.H2": {},
+      "oeis-a262922.R1.H2.R1.H2.R2.H3": {},
+      "oeis-a262922.R1.H2.R1.H2.R3.H1.R1.H1": {},
+      "oeis-a262922.R1.H2.R1.H2.R3.H1.R1.H2": {},
+      "oeis-a262922.R1.H2.R1.H2.R3.H1": {
+        "oeis-a262922.R1.H2.R1.H2.R3.H1.R1": [
+          "oeis-a262922.R1.H2.R1.H2.R3.H1.R1.H1",
+          "oeis-a262922.R1.H2.R1.H2.R3.H1.R1.H2"
+        ]
+      },
+      "oeis-a262922.R1.H2.R1.H2.R3.H2.R1.H1": {},
+      "oeis-a262922.R1.H2.R1.H2.R3.H2.R1.H2": {},
+      "oeis-a262922.R1.H2.R1.H2.R3.H2": {
+        "oeis-a262922.R1.H2.R1.H2.R3.H2.R1": [
+          "oeis-a262922.R1.H2.R1.H2.R3.H2.R1.H1",
+          "oeis-a262922.R1.H2.R1.H2.R3.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R1.H2.R1.H2": {
+        "oeis-a262922.R1.H2.R1.H2.R1": [
+          "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+          "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2"
+        ],
+        "oeis-a262922.R1.H2.R1.H2.R2": [
+          "oeis-a262922.R1.H2.R1.H2.R2.H3"
+        ],
+        "oeis-a262922.R1.H2.R1.H2.R3": [
+          "oeis-a262922.R1.H2.R1.H2.R3.H1.R1.H1",
+          "oeis-a262922.R1.H2.R1.H2.R3.H1.R1.H2",
+          "oeis-a262922.R1.H2.R1.H2.R3.H2.R1.H1",
+          "oeis-a262922.R1.H2.R1.H2.R3.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R1.H2": {
+        "oeis-a262922.R1.H2.R1": [
+          "oeis-a262922.R1.H2.R1.H2.R2.H3"
+        ]
+      },
+      "oeis-a262922.R2.H1.R1.H1.R1.H1": {},
+      "oeis-a262922.R2.H1.R1.H1.R1.H2": {},
+      "oeis-a262922.R2.H1.R1.H1": {
+        "oeis-a262922.R2.H1.R1.H1.R1": [
+          "oeis-a262922.R2.H1.R1.H1.R1.H1",
+          "oeis-a262922.R2.H1.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H1.R1.H2": {},
+      "oeis-a262922.R2.H1": {
+        "oeis-a262922.R2.H1.R1": [
+          "oeis-a262922.R2.H1.R1.H1.R1.H1",
+          "oeis-a262922.R2.H1.R1.H1.R1.H2",
+          "oeis-a262922.R2.H1.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R2.H1.R1.H1": {},
+      "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H1": {},
+      "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H2": {},
+      "oeis-a262922.R2.H2.R2.H1.R1.H2": {
+        "oeis-a262922.R2.H2.R2.H1.R1.H2.R1": [
+          "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H1": {},
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H2": {},
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1": {
+        "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1": [
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H1": {},
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H2": {},
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2": {
+        "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1": [
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R2.H1.R1.H3": {
+        "oeis-a262922.R2.H2.R2.H1.R1.H3.R1": [
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H2",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R2.H1": {
+        "oeis-a262922.R2.H2.R2.H1.R1": [
+          "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H2",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H2",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R2.H2.R1.H1.R1.H1": {},
+      "oeis-a262922.R2.H2.R2.H2.R1.H1.R1.H2": {},
+      "oeis-a262922.R2.H2.R2.H2.R1.H1": {
+        "oeis-a262922.R2.H2.R2.H2.R1.H1.R1": [
+          "oeis-a262922.R2.H2.R2.H2.R1.H1.R1.H1",
+          "oeis-a262922.R2.H2.R2.H2.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R2.H2.R1.H2.R1.H1": {},
+      "oeis-a262922.R2.H2.R2.H2.R1.H2.R1.H2": {},
+      "oeis-a262922.R2.H2.R2.H2.R1.H2": {
+        "oeis-a262922.R2.H2.R2.H2.R1.H2.R1": [
+          "oeis-a262922.R2.H2.R2.H2.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R2.H2.R2.H1": {},
+      "oeis-a262922.R2.H2.R2.H2.R2.H2": {},
+      "oeis-a262922.R2.H2.R2.H2": {
+        "oeis-a262922.R2.H2.R2.H2.R1": [
+          "oeis-a262922.R2.H2.R2.H2.R1.H1.R1.H1",
+          "oeis-a262922.R2.H2.R2.H2.R1.H1.R1.H2",
+          "oeis-a262922.R2.H2.R2.H2.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H2.R1.H2.R1.H2"
+        ],
+        "oeis-a262922.R2.H2.R2.H2.R2": [
+          "oeis-a262922.R2.H2.R2.H2.R2.H1",
+          "oeis-a262922.R2.H2.R2.H2.R2.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2.R3.H1": {},
+      "oeis-a262922.R2.H2.R3.H2.R1.H1": {},
+      "oeis-a262922.R2.H2.R3.H2.R1.H2": {},
+      "oeis-a262922.R2.H2.R3.H2": {
+        "oeis-a262922.R2.H2.R3.H2.R1": [
+          "oeis-a262922.R2.H2.R3.H2.R1.H1",
+          "oeis-a262922.R2.H2.R3.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R2.H2": {
+        "oeis-a262922.R2.H2.R2": [
+          "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H2",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H2",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H1",
+          "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H2",
+          "oeis-a262922.R2.H2.R2.H2.R2.H1",
+          "oeis-a262922.R2.H2.R2.H2.R2.H2"
+        ],
+        "oeis-a262922.R2.H2.R3": [
+          "oeis-a262922.R2.H2.R3.H2.R1.H1",
+          "oeis-a262922.R2.H2.R3.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H1.R1.H1": {},
+      "oeis-a262922.R3.H1.R1.H2": {},
+      "oeis-a262922.R3.H1.R2.H1": {},
+      "oeis-a262922.R3.H1.R2.H2": {},
+      "oeis-a262922.R3.H1.R2.H3": {},
+      "oeis-a262922.R3.H1.R3.H1.R1.H1.R1.H1": {},
+      "oeis-a262922.R3.H1.R3.H1.R1.H1.R1.H2": {},
+      "oeis-a262922.R3.H1.R3.H1.R1.H1": {
+        "oeis-a262922.R3.H1.R3.H1.R1.H1.R1": [
+          "oeis-a262922.R3.H1.R3.H1.R1.H1.R1.H1"
+        ]
+      },
+      "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H1": {},
+      "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H2": {},
+      "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1": {
+        "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1": [
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H2": {},
+      "oeis-a262922.R3.H1.R3.H1.R1.H2": {
+        "oeis-a262922.R3.H1.R3.H1.R1.H2.R1": [
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H1.R3.H1": {
+        "oeis-a262922.R3.H1.R3.H1.R1": [
+          "oeis-a262922.R3.H1.R3.H1.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H1": {},
+      "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H2": {},
+      "oeis-a262922.R3.H1.R3.H2.R1.H1": {
+        "oeis-a262922.R3.H1.R3.H2.R1.H1.R1": [
+          "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H1.R3.H2.R1.H2": {},
+      "oeis-a262922.R3.H1.R3.H2": {
+        "oeis-a262922.R3.H1.R3.H2.R1": [
+          "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H2",
+          "oeis-a262922.R3.H1.R3.H2.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H1": {},
+      "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H2": {},
+      "oeis-a262922.R3.H1.R3.H3.R1.H1": {
+        "oeis-a262922.R3.H1.R3.H3.R1.H1.R1": [
+          "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H1.R3.H3.R1.H2": {},
+      "oeis-a262922.R3.H1.R3.H3": {
+        "oeis-a262922.R3.H1.R3.H3.R1": [
+          "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H2",
+          "oeis-a262922.R3.H1.R3.H3.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H1": {
+        "oeis-a262922.R3.H1.R1": [
+          "oeis-a262922.R3.H1.R1.H1",
+          "oeis-a262922.R3.H1.R1.H2"
+        ],
+        "oeis-a262922.R3.H1.R2": [
+          "oeis-a262922.R3.H1.R2.H1",
+          "oeis-a262922.R3.H1.R2.H2",
+          "oeis-a262922.R3.H1.R2.H3"
+        ],
+        "oeis-a262922.R3.H1.R3": [
+          "oeis-a262922.R3.H1.R3.H1.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H2",
+          "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H2",
+          "oeis-a262922.R3.H1.R3.H2.R1.H2",
+          "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H1",
+          "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H2",
+          "oeis-a262922.R3.H1.R3.H3.R1.H2"
+        ]
+      },
+      "oeis-a262922.R3.H2.R1.H1": {},
+      "oeis-a262922.R3.H2.R1.H2": {},
+      "oeis-a262922.R3.H2.R2.H1": {},
+      "oeis-a262922.R3.H2.R2.H2": {},
+      "oeis-a262922.R3.H2.R2.H3": {},
+      "oeis-a262922.R3.H2": {
+        "oeis-a262922.R3.H2.R1": [
+          "oeis-a262922.R3.H2.R1.H1",
+          "oeis-a262922.R3.H2.R1.H2"
+        ],
+        "oeis-a262922.R3.H2.R2": [
+          "oeis-a262922.R3.H2.R2.H1",
+          "oeis-a262922.R3.H2.R2.H2",
+          "oeis-a262922.R3.H2.R2.H3"
+        ]
+      },
+      "oeis-a262922": {
+        "oeis-a262922.R1": [
+          "oeis-a262922.R1.H2.R1.H2.R2.H3"
+        ],
+        "oeis-a262922.R2": [
+          "oeis-a262922.R2.H1.R1.H1.R1.H1",
+          "oeis-a262922.R2.H1.R1.H1.R1.H2",
+          "oeis-a262922.R2.H1.R1.H2",
+          "oeis-a262922.R2.H2.R3.H2.R1.H1",
+          "oeis-a262922.R2.H2.R3.H2.R1.H2"
+        ],
+        "oeis-a262922.R3": [
+          "oeis-a262922.R3.H1.R1.H1",
+          "oeis-a262922.R3.H1.R1.H2",
+          "oeis-a262922.R3.H2.R1.H1",
+          "oeis-a262922.R3.H2.R1.H2"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a262922.R1.H2.R1.H2.R2.H3"
+    ],
+    "states": {
+      "oeis-a262922.R1.H1": "proved",
+      "oeis-a262922.R1.H1.R1.H1": "proved",
+      "oeis-a262922.R1.H1.R1.H2": "proved",
+      "oeis-a262922.R1.H1.R1.H2.R1.H1": "proved",
+      "oeis-a262922.R1.H1.R1.H2.R1.H2": "proved",
+      "oeis-a262922.R1.H1.R2.H1": "proved",
+      "oeis-a262922.R1.H1.R2.H2": "proved",
+      "oeis-a262922.R1.H1.R2.H3": "proved",
+      "oeis-a262922.R1.H2": "open",
+      "oeis-a262922.R1.H2.R1.H1": "proved",
+      "oeis-a262922.R1.H2.R1.H2": "open",
+      "oeis-a262922.R1.H2.R1.H2.R1.H1": "proved",
+      "oeis-a262922.R1.H2.R1.H2.R1.H2": "open",
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H1": "proved",
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2": "open",
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1": "open",
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2": "open",
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R2.H1": "open",
+      "oeis-a262922.R1.H2.R1.H2.R1.H2.R1.H2.R2.H2": "open",
+      "oeis-a262922.R1.H2.R1.H2.R2.H1": "proved",
+      "oeis-a262922.R1.H2.R1.H2.R2.H2": "proved",
+      "oeis-a262922.R1.H2.R1.H2.R2.H3": "open",
+      "oeis-a262922.R1.H2.R1.H2.R3.H1": "open",
+      "oeis-a262922.R1.H2.R1.H2.R3.H1.R1.H1": "open",
+      "oeis-a262922.R1.H2.R1.H2.R3.H1.R1.H2": "open",
+      "oeis-a262922.R1.H2.R1.H2.R3.H2": "open",
+      "oeis-a262922.R1.H2.R1.H2.R3.H2.R1.H1": "open",
+      "oeis-a262922.R1.H2.R1.H2.R3.H2.R1.H2": "open",
+      "oeis-a262922.R2.H1": "open",
+      "oeis-a262922.R2.H1.R1.H1": "open",
+      "oeis-a262922.R2.H1.R1.H1.R1.H1": "open",
+      "oeis-a262922.R2.H1.R1.H1.R1.H2": "open",
+      "oeis-a262922.R2.H1.R1.H2": "open",
+      "oeis-a262922.R2.H2": "open",
+      "oeis-a262922.R2.H2.R2.H1": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H1": "proved",
+      "oeis-a262922.R2.H2.R2.H1.R1.H2": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H1": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H2.R1.H2": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H3": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H1": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H1.R1.H2": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H1": "open",
+      "oeis-a262922.R2.H2.R2.H1.R1.H3.R1.H2.R1.H2": "open",
+      "oeis-a262922.R2.H2.R2.H2": "open",
+      "oeis-a262922.R2.H2.R2.H2.R1.H1": "open",
+      "oeis-a262922.R2.H2.R2.H2.R1.H1.R1.H1": "open",
+      "oeis-a262922.R2.H2.R2.H2.R1.H1.R1.H2": "open",
+      "oeis-a262922.R2.H2.R2.H2.R1.H2": "open",
+      "oeis-a262922.R2.H2.R2.H2.R1.H2.R1.H1": "open",
+      "oeis-a262922.R2.H2.R2.H2.R1.H2.R1.H2": "open",
+      "oeis-a262922.R2.H2.R2.H2.R2.H1": "open",
+      "oeis-a262922.R2.H2.R2.H2.R2.H2": "open",
+      "oeis-a262922.R2.H2.R3.H1": "proved",
+      "oeis-a262922.R2.H2.R3.H2": "open",
+      "oeis-a262922.R2.H2.R3.H2.R1.H1": "open",
+      "oeis-a262922.R2.H2.R3.H2.R1.H2": "open",
+      "oeis-a262922.R3.H1": "open",
+      "oeis-a262922.R3.H1.R1.H1": "open",
+      "oeis-a262922.R3.H1.R1.H2": "open",
+      "oeis-a262922.R3.H1.R2.H1": "open",
+      "oeis-a262922.R3.H1.R2.H2": "open",
+      "oeis-a262922.R3.H1.R2.H3": "open",
+      "oeis-a262922.R3.H1.R3.H1": "open",
+      "oeis-a262922.R3.H1.R3.H1.R1.H1": "open",
+      "oeis-a262922.R3.H1.R3.H1.R1.H1.R1.H1": "open",
+      "oeis-a262922.R3.H1.R3.H1.R1.H1.R1.H2": "proved",
+      "oeis-a262922.R3.H1.R3.H1.R1.H2": "open",
+      "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1": "open",
+      "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H1": "open",
+      "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H1.R1.H2": "open",
+      "oeis-a262922.R3.H1.R3.H1.R1.H2.R1.H2": "open",
+      "oeis-a262922.R3.H1.R3.H2": "open",
+      "oeis-a262922.R3.H1.R3.H2.R1.H1": "open",
+      "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H1": "open",
+      "oeis-a262922.R3.H1.R3.H2.R1.H1.R1.H2": "open",
+      "oeis-a262922.R3.H1.R3.H2.R1.H2": "open",
+      "oeis-a262922.R3.H1.R3.H3": "open",
+      "oeis-a262922.R3.H1.R3.H3.R1.H1": "open",
+      "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H1": "open",
+      "oeis-a262922.R3.H1.R3.H3.R1.H1.R1.H2": "open",
+      "oeis-a262922.R3.H1.R3.H3.R1.H2": "open",
+      "oeis-a262922.R3.H2": "open",
+      "oeis-a262922.R3.H2.R1.H1": "open",
+      "oeis-a262922.R3.H2.R1.H2": "open",
+      "oeis-a262922.R3.H2.R2.H1": "open",
+      "oeis-a262922.R3.H2.R2.H2": "open",
+      "oeis-a262922.R3.H2.R2.H3": "open",
+      "oeis-a262922": "open"
+    }
+  },
+  "oeis-a269363": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 0,
+    "paths": {
+      "oeis-a269363.R1.H1.R1.H1": {},
+      "oeis-a269363.R1.H1.R1.H2.R1.H1": {},
+      "oeis-a269363.R1.H1.R1.H2.R1.H2": {},
+      "oeis-a269363.R1.H1.R1.H2": {
+        "oeis-a269363.R1.H1.R1.H2.R1": [
+          "oeis-a269363.R1.H1.R1.H2.R1.H1",
+          "oeis-a269363.R1.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a269363.R1.H1": {
+        "oeis-a269363.R1.H1.R1": [
+          "oeis-a269363.R1.H1.R1.H1",
+          "oeis-a269363.R1.H1.R1.H2.R1.H1",
+          "oeis-a269363.R1.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a269363.R1.H2": {},
+      "oeis-a269363.R2.H1.R1.H1": {},
+      "oeis-a269363.R2.H1.R1.H2.R1.H1": {},
+      "oeis-a269363.R2.H1.R1.H2.R1.H2": {},
+      "oeis-a269363.R2.H1.R1.H2": {
+        "oeis-a269363.R2.H1.R1.H2.R1": [
+          "oeis-a269363.R2.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a269363.R2.H1": {
+        "oeis-a269363.R2.H1.R1": [
+          "oeis-a269363.R2.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a269363.R2.H2.R1.H1": {},
+      "oeis-a269363.R2.H2.R1.H2": {},
+      "oeis-a269363.R2.H2": {
+        "oeis-a269363.R2.H2.R1": [
+          "oeis-a269363.R2.H2.R1.H2"
+        ]
+      },
+      "oeis-a269363": {
+        "oeis-a269363.R1": [
+          "oeis-a269363.R1.H1.R1.H1",
+          "oeis-a269363.R1.H1.R1.H2.R1.H1",
+          "oeis-a269363.R1.H1.R1.H2.R1.H2",
+          "oeis-a269363.R1.H2"
+        ],
+        "oeis-a269363.R2": [
+          "oeis-a269363.R2.H2.R1.H2"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a269363.R2.H2.R1.H2"
+    ],
+    "states": {
+      "oeis-a269363.R1.H1": "open",
+      "oeis-a269363.R1.H1.R1.H1": "open",
+      "oeis-a269363.R1.H1.R1.H2": "open",
+      "oeis-a269363.R1.H1.R1.H2.R1.H1": "open",
+      "oeis-a269363.R1.H1.R1.H2.R1.H2": "open",
+      "oeis-a269363.R1.H2": "open",
+      "oeis-a269363.R2.H1": "proved",
+      "oeis-a269363.R2.H1.R1.H1": "proved",
+      "oeis-a269363.R2.H1.R1.H2": "open",
+      "oeis-a269363.R2.H1.R1.H2.R1.H1": "proved",
+      "oeis-a269363.R2.H1.R1.H2.R1.H2": "open",
+      "oeis-a269363.R2.H2": "open",
+      "oeis-a269363.R2.H2.R1.H1": "proved",
+      "oeis-a269363.R2.H2.R1.H2": "open",
+      "oeis-a269363": "open"
+    }
+  },
+  "oeis-a290735": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 0,
+    "paths": {
+      "oeis-a290735.R1.H1": {},
+      "oeis-a290735.R1.H2.R1.H1": {},
+      "oeis-a290735.R1.H2.R1.H2": {},
+      "oeis-a290735.R1.H2": {
+        "oeis-a290735.R1.H2.R1": [
+          "oeis-a290735.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a290735.R1.H3.R1.H1": {},
+      "oeis-a290735.R1.H3.R1.H2": {},
+      "oeis-a290735.R1.H3": {
+        "oeis-a290735.R1.H3.R1": [
+          "oeis-a290735.R1.H3.R1.H1",
+          "oeis-a290735.R1.H3.R1.H2"
+        ]
+      },
+      "oeis-a290735.R2.H1": {},
+      "oeis-a290735.R2.H2": {},
+      "oeis-a290735.R2.H3.R1.H1": {},
+      "oeis-a290735.R2.H3.R1.H2": {},
+      "oeis-a290735.R2.H3": {
+        "oeis-a290735.R2.H3.R1": [
+          "oeis-a290735.R2.H3.R1.H2"
+        ]
+      },
+      "oeis-a290735.R3.H1": {},
+      "oeis-a290735.R3.H2.R1.H1": {},
+      "oeis-a290735.R3.H2.R1.H2": {},
+      "oeis-a290735.R3.H2": {
+        "oeis-a290735.R3.H2.R1": [
+          "oeis-a290735.R3.H2.R1.H2"
+        ]
+      },
+      "oeis-a290735": {
+        "oeis-a290735.R1": [
+          "oeis-a290735.R1.H1",
+          "oeis-a290735.R1.H2.R1.H2",
+          "oeis-a290735.R1.H3.R1.H1",
+          "oeis-a290735.R1.H3.R1.H2"
+        ],
+        "oeis-a290735.R2": [
+          "oeis-a290735.R2.H3.R1.H2"
+        ],
+        "oeis-a290735.R3": [
+          "oeis-a290735.R3.H2.R1.H2"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a290735.R2.H3.R1.H2"
+    ],
+    "states": {
+      "oeis-a290735.R1.H1": "open",
+      "oeis-a290735.R1.H2": "open",
+      "oeis-a290735.R1.H2.R1.H1": "proved",
+      "oeis-a290735.R1.H2.R1.H2": "open",
+      "oeis-a290735.R1.H3": "open",
+      "oeis-a290735.R1.H3.R1.H1": "open",
+      "oeis-a290735.R1.H3.R1.H2": "open",
+      "oeis-a290735.R2.H1": "proved",
+      "oeis-a290735.R2.H2": "proved",
+      "oeis-a290735.R2.H3": "open",
+      "oeis-a290735.R2.H3.R1.H1": "proved",
+      "oeis-a290735.R2.H3.R1.H2": "open",
+      "oeis-a290735.R3.H1": "proved",
+      "oeis-a290735.R3.H2": "open",
+      "oeis-a290735.R3.H2.R1.H1": "proved",
+      "oeis-a290735.R3.H2.R1.H2": "open",
+      "oeis-a290735": "open"
+    }
+  },
+  "oeis-a347928": {
+    "time": null,
+    "live": 0,
+    "paths": {
+      "oeis-a347928.R1.H1": {},
+      "oeis-a347928.R1.H2": {},
+      "oeis-a347928.R1.H3.R1.H1": {},
+      "oeis-a347928.R1.H3.R1.H2.R1.H1": {},
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H1": {},
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H2": {},
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1": {},
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2": {},
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H3": {
+        "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H3.R1": []
+      },
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H4": {},
+      "oeis-a347928.R1.H3.R1.H2.R1.H2": {
+        "oeis-a347928.R1.H3.R1.H2.R1.H2.R1": [
+          "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H4"
+        ]
+      },
+      "oeis-a347928.R1.H3.R1.H2": {
+        "oeis-a347928.R1.H3.R1.H2.R1": [
+          "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H4"
+        ]
+      },
+      "oeis-a347928.R1.H3": {
+        "oeis-a347928.R1.H3.R1": [
+          "oeis-a347928.R1.H3.R1.H1",
+          "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H4"
+        ]
+      },
+      "oeis-a347928.R1.H4.R1.H1": {},
+      "oeis-a347928.R1.H4.R1.H2.R1.H1": {},
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H1": {},
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H2": {},
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H3.R1.H1": {},
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H3.R1.H2": {},
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H3": {
+        "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H3.R1": []
+      },
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H4": {},
+      "oeis-a347928.R1.H4.R1.H2.R1.H2": {
+        "oeis-a347928.R1.H4.R1.H2.R1.H2.R1": [
+          "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H4"
+        ]
+      },
+      "oeis-a347928.R1.H4.R1.H2": {
+        "oeis-a347928.R1.H4.R1.H2.R1": [
+          "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H4"
+        ]
+      },
+      "oeis-a347928.R1.H4": {
+        "oeis-a347928.R1.H4.R1": [
+          "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H4"
+        ]
+      },
+      "oeis-a347928": {
+        "oeis-a347928.R1": [
+          "oeis-a347928.R1.H3.R1.H1",
+          "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H4",
+          "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H4"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a347928.R1.H3.R1.H1",
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H4",
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H4"
+    ],
+    "states": {
+      "oeis-a347928.R1.H1": "proved",
+      "oeis-a347928.R1.H2": "proved",
+      "oeis-a347928.R1.H3": "open",
+      "oeis-a347928.R1.H3.R1.H1": "open",
+      "oeis-a347928.R1.H3.R1.H2": "open",
+      "oeis-a347928.R1.H3.R1.H2.R1.H1": "proved",
+      "oeis-a347928.R1.H3.R1.H2.R1.H2": "open",
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H1": "proved",
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H2": "proved",
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H3": "proved",
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1": "proved",
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2": "proved",
+      "oeis-a347928.R1.H3.R1.H2.R1.H2.R1.H4": "open",
+      "oeis-a347928.R1.H4": "open",
+      "oeis-a347928.R1.H4.R1.H1": "proved",
+      "oeis-a347928.R1.H4.R1.H2": "open",
+      "oeis-a347928.R1.H4.R1.H2.R1.H1": "proved",
+      "oeis-a347928.R1.H4.R1.H2.R1.H2": "open",
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H1": "proved",
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H2": "proved",
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H3": "proved",
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H3.R1.H1": "proved",
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H3.R1.H2": "proved",
+      "oeis-a347928.R1.H4.R1.H2.R1.H2.R1.H4": "open",
+      "oeis-a347928": "open"
+    }
+  },
+  "oeis-a372030": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 0,
+    "paths": {
+      "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H1": {},
+      "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H2": {},
+      "oeis-a372030.R1.H1.R1.H1.R1.H1": {
+        "oeis-a372030.R1.H1.R1.H1.R1.H1.R1": [
+          "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1.R1.H1.R1.H2": {},
+      "oeis-a372030.R1.H1.R1.H1": {
+        "oeis-a372030.R1.H1.R1.H1.R1": [
+          "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H1": {},
+      "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H2": {},
+      "oeis-a372030.R1.H1.R1.H2.R1.H1": {
+        "oeis-a372030.R1.H1.R1.H2.R1.H1.R1": [
+          "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1.R1.H2.R1.H2": {},
+      "oeis-a372030.R1.H1.R1.H2": {
+        "oeis-a372030.R1.H1.R1.H2.R1": [
+          "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1.R2.H1": {},
+      "oeis-a372030.R1.H1.R2.H2.R1.H1": {},
+      "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H1": {},
+      "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H2": {},
+      "oeis-a372030.R1.H1.R2.H2.R1.H2": {
+        "oeis-a372030.R1.H1.R2.H2.R1.H2.R1": [
+          "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H1",
+          "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1.R2.H2": {
+        "oeis-a372030.R1.H1.R2.H2.R1": [
+          "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H1",
+          "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H1": {},
+      "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H2": {},
+      "oeis-a372030.R1.H1.R2.H3.R1.H1": {
+        "oeis-a372030.R1.H1.R2.H3.R1.H1.R1": [
+          "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H1": {},
+      "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H2": {},
+      "oeis-a372030.R1.H1.R2.H3.R1.H2": {
+        "oeis-a372030.R1.H1.R2.H3.R1.H2.R1": [
+          "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H1",
+          "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1.R2.H3": {
+        "oeis-a372030.R1.H1.R2.H3.R1": [
+          "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H1",
+          "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H1": {
+        "oeis-a372030.R1.H1.R1": [
+          "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R1.H2.R1.H2"
+        ],
+        "oeis-a372030.R1.H1.R2": [
+          "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H1",
+          "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H2",
+          "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H1",
+          "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H2.R1.H1": {},
+      "oeis-a372030.R1.H2.R1.H2.R1.H1": {},
+      "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H1": {},
+      "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H2": {},
+      "oeis-a372030.R1.H2.R1.H2.R1.H2": {
+        "oeis-a372030.R1.H2.R1.H2.R1.H2.R1": [
+          "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H1",
+          "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H2.R1.H2": {
+        "oeis-a372030.R1.H2.R1.H2.R1": [
+          "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H1",
+          "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R1.H2": {
+        "oeis-a372030.R1.H2.R1": [
+          "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H1",
+          "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a372030.R2.H1": {},
+      "oeis-a372030.R2.H2.R1.H1": {},
+      "oeis-a372030.R2.H2.R1.H2": {},
+      "oeis-a372030.R2.H2.R1.H3.R1.H1": {},
+      "oeis-a372030.R2.H2.R1.H3.R1.H2": {},
+      "oeis-a372030.R2.H2.R1.H3": {
+        "oeis-a372030.R2.H2.R1.H3.R1": [
+          "oeis-a372030.R2.H2.R1.H3.R1.H1",
+          "oeis-a372030.R2.H2.R1.H3.R1.H2"
+        ]
+      },
+      "oeis-a372030.R2.H2": {
+        "oeis-a372030.R2.H2.R1": [
+          "oeis-a372030.R2.H2.R1.H3.R1.H1",
+          "oeis-a372030.R2.H2.R1.H3.R1.H2"
+        ]
+      },
+      "oeis-a372030.R3.H1.R1.H1": {},
+      "oeis-a372030.R3.H1.R1.H2": {},
+      "oeis-a372030.R3.H1": {
+        "oeis-a372030.R3.H1.R1": [
+          "oeis-a372030.R3.H1.R1.H1",
+          "oeis-a372030.R3.H1.R1.H2"
+        ]
+      },
+      "oeis-a372030.R3.H2": {},
+      "oeis-a372030": {
+        "oeis-a372030.R1": [
+          "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a372030.R1.H1.R1.H2.R1.H2",
+          "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H1",
+          "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H2"
+        ],
+        "oeis-a372030.R2": [
+          "oeis-a372030.R2.H2.R1.H3.R1.H1",
+          "oeis-a372030.R2.H2.R1.H3.R1.H2"
+        ],
+        "oeis-a372030.R3": [
+          "oeis-a372030.R3.H1.R1.H1",
+          "oeis-a372030.R3.H1.R1.H2"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a372030.R3.H1.R1.H1",
+      "oeis-a372030.R3.H1.R1.H2"
+    ],
+    "states": {
+      "oeis-a372030.R1.H1": "open",
+      "oeis-a372030.R1.H1.R1.H1": "open",
+      "oeis-a372030.R1.H1.R1.H1.R1.H1": "open",
+      "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H1": "open",
+      "oeis-a372030.R1.H1.R1.H1.R1.H1.R1.H2": "open",
+      "oeis-a372030.R1.H1.R1.H1.R1.H2": "open",
+      "oeis-a372030.R1.H1.R1.H2": "open",
+      "oeis-a372030.R1.H1.R1.H2.R1.H1": "open",
+      "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H1": "open",
+      "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H2": "open",
+      "oeis-a372030.R1.H1.R1.H2.R1.H2": "open",
+      "oeis-a372030.R1.H1.R2.H1": "proved",
+      "oeis-a372030.R1.H1.R2.H2": "open",
+      "oeis-a372030.R1.H1.R2.H2.R1.H1": "proved",
+      "oeis-a372030.R1.H1.R2.H2.R1.H2": "open",
+      "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H1": "open",
+      "oeis-a372030.R1.H1.R2.H2.R1.H2.R1.H2": "open",
+      "oeis-a372030.R1.H1.R2.H3": "open",
+      "oeis-a372030.R1.H1.R2.H3.R1.H1": "open",
+      "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H1": "open",
+      "oeis-a372030.R1.H1.R2.H3.R1.H1.R1.H2": "open",
+      "oeis-a372030.R1.H1.R2.H3.R1.H2": "open",
+      "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H1": "open",
+      "oeis-a372030.R1.H1.R2.H3.R1.H2.R1.H2": "open",
+      "oeis-a372030.R1.H2": "open",
+      "oeis-a372030.R1.H2.R1.H1": "proved",
+      "oeis-a372030.R1.H2.R1.H2": "open",
+      "oeis-a372030.R1.H2.R1.H2.R1.H1": "proved",
+      "oeis-a372030.R1.H2.R1.H2.R1.H2": "open",
+      "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H1": "open",
+      "oeis-a372030.R1.H2.R1.H2.R1.H2.R1.H2": "open",
+      "oeis-a372030.R2.H1": "proved",
+      "oeis-a372030.R2.H2": "open",
+      "oeis-a372030.R2.H2.R1.H1": "proved",
+      "oeis-a372030.R2.H2.R1.H2": "proved",
+      "oeis-a372030.R2.H2.R1.H3": "open",
+      "oeis-a372030.R2.H2.R1.H3.R1.H1": "open",
+      "oeis-a372030.R2.H2.R1.H3.R1.H2": "open",
+      "oeis-a372030.R3.H1": "open",
+      "oeis-a372030.R3.H1.R1.H1": "open",
+      "oeis-a372030.R3.H1.R1.H2": "open",
+      "oeis-a372030.R3.H2": "proved",
+      "oeis-a372030": "open"
+    }
+  },
+  "oeis-a374445": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 0,
+    "paths": {
+      "oeis-a374445.R1.H1.R1.H1": {},
+      "oeis-a374445.R1.H1.R1.H2": {},
+      "oeis-a374445.R1.H1": {
+        "oeis-a374445.R1.H1.R1": [
+          "oeis-a374445.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a374445.R1.H2": {},
+      "oeis-a374445": {
+        "oeis-a374445.R1": [
+          "oeis-a374445.R1.H1.R1.H2"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a374445.R1.H1.R1.H2"
+    ],
+    "states": {
+      "oeis-a374445.R1.H1": "open",
+      "oeis-a374445.R1.H1.R1.H1": "proved",
+      "oeis-a374445.R1.H1.R1.H2": "open",
+      "oeis-a374445.R1.H2": "proved",
+      "oeis-a374445": "open"
+    }
+  },
+  "oeis-a399492": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 1,
+    "paths": {
+      "oeis-a399492.R1.H1.R1.H1": {},
+      "oeis-a399492.R1.H1.R1.H2": {},
+      "oeis-a399492.R1.H1.R2.H1": {},
+      "oeis-a399492.R1.H1.R2.H2": {},
+      "oeis-a399492.R1.H1": {
+        "oeis-a399492.R1.H1.R1": [
+          "oeis-a399492.R1.H1.R1.H2"
+        ],
+        "oeis-a399492.R1.H1.R2": [
+          "oeis-a399492.R1.H1.R2.H1",
+          "oeis-a399492.R1.H1.R2.H2"
+        ]
+      },
+      "oeis-a399492.R1.H2": {},
+      "oeis-a399492.R2.H1.R1.H1.R1.H1": {},
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H1": {},
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H2": {},
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1": {
+        "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1": [
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1": {},
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H2": {},
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2": {
+        "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1": [
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a399492.R2.H1.R1.H1.R1.H2": {
+        "oeis-a399492.R2.H1.R1.H1.R1.H2.R1": [
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a399492.R2.H1.R1.H1": {
+        "oeis-a399492.R2.H1.R1.H1.R1": [
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a399492.R2.H1.R1.H2": {},
+      "oeis-a399492.R2.H1": {
+        "oeis-a399492.R2.H1.R1": [
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H2",
+          "oeis-a399492.R2.H1.R1.H2"
+        ]
+      },
+      "oeis-a399492.R2.H2.R1.H1": {},
+      "oeis-a399492.R2.H2.R1.H2": {},
+      "oeis-a399492.R2.H2": {
+        "oeis-a399492.R2.H2.R1": [
+          "oeis-a399492.R2.H2.R1.H1",
+          "oeis-a399492.R2.H2.R1.H2"
+        ]
+      },
+      "oeis-a399492.R3.H1": {},
+      "oeis-a399492.R3.H2.R1.H1": {},
+      "oeis-a399492.R3.H2.R1.H2": {},
+      "oeis-a399492.R3.H2": {
+        "oeis-a399492.R3.H2.R1": [
+          "oeis-a399492.R3.H2.R1.H1",
+          "oeis-a399492.R3.H2.R1.H2"
+        ]
+      },
+      "oeis-a399492": {
+        "oeis-a399492.R1": [
+          "oeis-a399492.R1.H1.R1.H2",
+          "oeis-a399492.R1.H2"
+        ],
+        "oeis-a399492.R2": [
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H2",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+          "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H2",
+          "oeis-a399492.R2.H1.R1.H2",
+          "oeis-a399492.R2.H2.R1.H1",
+          "oeis-a399492.R2.H2.R1.H2"
+        ],
+        "oeis-a399492.R3": [
+          "oeis-a399492.R3.H1",
+          "oeis-a399492.R3.H2.R1.H1",
+          "oeis-a399492.R3.H2.R1.H2"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a399492.R1.H1.R1.H2",
+      "oeis-a399492.R1.H2"
+    ],
+    "states": {
+      "oeis-a399492.R1.H1": "open",
+      "oeis-a399492.R1.H1.R1.H1": "proved",
+      "oeis-a399492.R1.H1.R1.H2": "open",
+      "oeis-a399492.R1.H1.R2.H1": "open",
+      "oeis-a399492.R1.H1.R2.H2": "open",
+      "oeis-a399492.R1.H2": "open",
+      "oeis-a399492.R2.H1": "open",
+      "oeis-a399492.R2.H1.R1.H1": "open",
+      "oeis-a399492.R2.H1.R1.H1.R1.H1": "proved",
+      "oeis-a399492.R2.H1.R1.H1.R1.H2": "open",
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1": "open",
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H1": "open",
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H1.R1.H2": "open",
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2": "open",
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1": "open",
+      "oeis-a399492.R2.H1.R1.H1.R1.H2.R1.H2.R1.H2": "open",
+      "oeis-a399492.R2.H1.R1.H2": "open",
+      "oeis-a399492.R2.H2": "open",
+      "oeis-a399492.R2.H2.R1.H1": "open",
+      "oeis-a399492.R2.H2.R1.H2": "open",
+      "oeis-a399492.R3.H1": "open",
+      "oeis-a399492.R3.H2": "open",
+      "oeis-a399492.R3.H2.R1.H1": "open",
+      "oeis-a399492.R3.H2.R1.H2": "open",
+      "oeis-a399492": "open"
+    }
+  },
+  "oeis-a402459": {
+    "time": "2026-12-30T07:36:18.300Z",
+    "live": 0,
+    "paths": {
+      "oeis-a402459.R1.H1": {},
+      "oeis-a402459.R1.H2.R1.H1": {},
+      "oeis-a402459.R1.H2.R1.H2.R1.H1.R1.H1": {},
+      "oeis-a402459.R1.H2.R1.H2.R1.H1.R1.H2": {},
+      "oeis-a402459.R1.H2.R1.H2.R1.H1.R1.H3": {},
+      "oeis-a402459.R1.H2.R1.H2.R1.H1.R1.H4": {},
+      "oeis-a402459.R1.H2.R1.H2.R1.H1": {
+        "oeis-a402459.R1.H2.R1.H2.R1.H1.R1": []
+      },
+      "oeis-a402459.R1.H2.R1.H2.R1.H2": {},
+      "oeis-a402459.R1.H2.R1.H2": {
+        "oeis-a402459.R1.H2.R1.H2.R1": [
+          "oeis-a402459.R1.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a402459.R1.H2.R1.H3.R1.H1": {},
+      "oeis-a402459.R1.H2.R1.H3.R1.H2": {},
+      "oeis-a402459.R1.H2.R1.H3": {
+        "oeis-a402459.R1.H2.R1.H3.R1": [
+          "oeis-a402459.R1.H2.R1.H3.R1.H2"
+        ]
+      },
+      "oeis-a402459.R1.H2": {
+        "oeis-a402459.R1.H2.R1": [
+          "oeis-a402459.R1.H2.R1.H2.R1.H2",
+          "oeis-a402459.R1.H2.R1.H3.R1.H2"
+        ]
+      },
+      "oeis-a402459.R2.H1.R1.H1": {},
+      "oeis-a402459.R2.H1.R1.H2.R1.H1": {},
+      "oeis-a402459.R2.H1.R1.H2.R1.H2": {},
+      "oeis-a402459.R2.H1.R1.H2": {
+        "oeis-a402459.R2.H1.R1.H2.R1": [
+          "oeis-a402459.R2.H1.R1.H2.R1.H1",
+          "oeis-a402459.R2.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a402459.R2.H1": {
+        "oeis-a402459.R2.H1.R1": [
+          "oeis-a402459.R2.H1.R1.H2.R1.H1",
+          "oeis-a402459.R2.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a402459.R2.H2.R1.H1": {},
+      "oeis-a402459.R2.H2.R1.H2": {},
+      "oeis-a402459.R2.H2": {
+        "oeis-a402459.R2.H2.R1": []
+      },
+      "oeis-a402459.R3.H1.R1.H1.R1.H1": {},
+      "oeis-a402459.R3.H1.R1.H1.R1.H2": {},
+      "oeis-a402459.R3.H1.R1.H1": {
+        "oeis-a402459.R3.H1.R1.H1.R1": [
+          "oeis-a402459.R3.H1.R1.H1.R1.H1",
+          "oeis-a402459.R3.H1.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a402459.R3.H1.R1.H2.R1.H1": {},
+      "oeis-a402459.R3.H1.R1.H2.R1.H2": {},
+      "oeis-a402459.R3.H1.R1.H2": {
+        "oeis-a402459.R3.H1.R1.H2.R1": [
+          "oeis-a402459.R3.H1.R1.H2.R1.H1",
+          "oeis-a402459.R3.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a402459.R3.H1": {
+        "oeis-a402459.R3.H1.R1": [
+          "oeis-a402459.R3.H1.R1.H1.R1.H1",
+          "oeis-a402459.R3.H1.R1.H1.R1.H2",
+          "oeis-a402459.R3.H1.R1.H2.R1.H1",
+          "oeis-a402459.R3.H1.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a402459.R3.H2.R1.H1.R1.H1": {},
+      "oeis-a402459.R3.H2.R1.H1.R1.H2": {},
+      "oeis-a402459.R3.H2.R1.H1": {
+        "oeis-a402459.R3.H2.R1.H1.R1": [
+          "oeis-a402459.R3.H2.R1.H1.R1.H1",
+          "oeis-a402459.R3.H2.R1.H1.R1.H2"
+        ]
+      },
+      "oeis-a402459.R3.H2.R1.H2.R1.H1": {},
+      "oeis-a402459.R3.H2.R1.H2.R1.H2": {},
+      "oeis-a402459.R3.H2.R1.H2": {
+        "oeis-a402459.R3.H2.R1.H2.R1": [
+          "oeis-a402459.R3.H2.R1.H2.R1.H1",
+          "oeis-a402459.R3.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a402459.R3.H2": {
+        "oeis-a402459.R3.H2.R1": [
+          "oeis-a402459.R3.H2.R1.H1.R1.H1",
+          "oeis-a402459.R3.H2.R1.H1.R1.H2",
+          "oeis-a402459.R3.H2.R1.H2.R1.H1",
+          "oeis-a402459.R3.H2.R1.H2.R1.H2"
+        ]
+      },
+      "oeis-a402459.R3.H3.R1.H1": {},
+      "oeis-a402459.R3.H3.R1.H2": {},
+      "oeis-a402459.R3.H3": {
+        "oeis-a402459.R3.H3.R1": [
+          "oeis-a402459.R3.H3.R1.H1",
+          "oeis-a402459.R3.H3.R1.H2"
+        ]
+      },
+      "oeis-a402459": {
+        "oeis-a402459.R1": [
+          "oeis-a402459.R1.H2.R1.H2.R1.H2",
+          "oeis-a402459.R1.H2.R1.H3.R1.H2"
+        ],
+        "oeis-a402459.R2": [
+          "oeis-a402459.R2.H1.R1.H2.R1.H1",
+          "oeis-a402459.R2.H1.R1.H2.R1.H2"
+        ],
+        "oeis-a402459.R3": [
+          "oeis-a402459.R3.H1.R1.H1.R1.H1",
+          "oeis-a402459.R3.H1.R1.H1.R1.H2",
+          "oeis-a402459.R3.H1.R1.H2.R1.H1",
+          "oeis-a402459.R3.H1.R1.H2.R1.H2",
+          "oeis-a402459.R3.H2.R1.H1.R1.H1",
+          "oeis-a402459.R3.H2.R1.H1.R1.H2",
+          "oeis-a402459.R3.H2.R1.H2.R1.H1",
+          "oeis-a402459.R3.H2.R1.H2.R1.H2",
+          "oeis-a402459.R3.H3.R1.H1",
+          "oeis-a402459.R3.H3.R1.H2"
+        ]
+      }
+    },
+    "leaves": [
+      "oeis-a402459.R1.H2.R1.H2.R1.H2",
+      "oeis-a402459.R1.H2.R1.H3.R1.H2"
+    ],
+    "states": {
+      "oeis-a402459.R1.H1": "proved",
+      "oeis-a402459.R1.H2": "open",
+      "oeis-a402459.R1.H2.R1.H1": "proved",
+      "oeis-a402459.R1.H2.R1.H2": "open",
+      "oeis-a402459.R1.H2.R1.H2.R1.H1": "proved",
+      "oeis-a402459.R1.H2.R1.H2.R1.H1.R1.H1": "proved",
+      "oeis-a402459.R1.H2.R1.H2.R1.H1.R1.H2": "proved",
+      "oeis-a402459.R1.H2.R1.H2.R1.H1.R1.H3": "proved",
+      "oeis-a402459.R1.H2.R1.H2.R1.H1.R1.H4": "proved",
+      "oeis-a402459.R1.H2.R1.H2.R1.H2": "open",
+      "oeis-a402459.R1.H2.R1.H3": "open",
+      "oeis-a402459.R1.H2.R1.H3.R1.H1": "proved",
+      "oeis-a402459.R1.H2.R1.H3.R1.H2": "open",
+      "oeis-a402459.R2.H1": "open",
+      "oeis-a402459.R2.H1.R1.H1": "proved",
+      "oeis-a402459.R2.H1.R1.H2": "open",
+      "oeis-a402459.R2.H1.R1.H2.R1.H1": "open",
+      "oeis-a402459.R2.H1.R1.H2.R1.H2": "open",
+      "oeis-a402459.R2.H2": "proved",
+      "oeis-a402459.R2.H2.R1.H1": "proved",
+      "oeis-a402459.R2.H2.R1.H2": "proved",
+      "oeis-a402459.R3.H1": "open",
+      "oeis-a402459.R3.H1.R1.H1": "open",
+      "oeis-a402459.R3.H1.R1.H1.R1.H1": "open",
+      "oeis-a402459.R3.H1.R1.H1.R1.H2": "open",
+      "oeis-a402459.R3.H1.R1.H2": "open",
+      "oeis-a402459.R3.H1.R1.H2.R1.H1": "open",
+      "oeis-a402459.R3.H1.R1.H2.R1.H2": "open",
+      "oeis-a402459.R3.H2": "open",
+      "oeis-a402459.R3.H2.R1.H1": "open",
+      "oeis-a402459.R3.H2.R1.H1.R1.H1": "open",
+      "oeis-a402459.R3.H2.R1.H1.R1.H2": "open",
+      "oeis-a402459.R3.H2.R1.H2": "open",
+      "oeis-a402459.R3.H2.R1.H2.R1.H1": "open",
+      "oeis-a402459.R3.H2.R1.H2.R1.H2": "open",
+      "oeis-a402459.R3.H3": "open",
+      "oeis-a402459.R3.H3.R1.H1": "open",
+      "oeis-a402459.R3.H3.R1.H2": "open",
+      "oeis-a402459": "open"
+    }
+  }
+}

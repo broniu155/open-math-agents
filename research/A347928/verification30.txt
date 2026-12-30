@@ -1,0 +1,63 @@
+Local Lean 4.33.1 checks, 2026-12-30 UTC
+The prior statement, Combined29 and Descent29 are the unchanged prerequisites.
+Build in this order after adding the current directory to LEAN_PATH.
+
+lean -o OMAStatements/S_oeis_a347928.olean OMAStatements/S_oeis_a347928.lean
+lean -o Combined29.olean Combined29.lean
+lean -o Descent29.olean Descent29.lean
+lean -o TwoRows30.olean TwoRows30.lean
+lean -o Boundary30.olean Boundary30.lean
+lean -o Accepted30.olean Accepted30.lean
+lean -o Lift30.olean Lift30.lean
+lean -o Families30.olean Families30.lean
+lean -o Application30.olean Application30.lean
+lean -o Blocks30.olean Blocks30.lean
+lean -o Simultaneous30.olean Simultaneous30.lean
+lean -o Transfer30.olean Transfer30.lean
+lean -o Low30.olean Low30.lean
+lean -o Composite30.olean Composite30.lean
+lean -o Bits30.olean Bits30.lean
+lean -o Leading30.olean Leading30.lean
+lean -o Prefix30.olean Prefix30.lean
+lean -o End30.olean End30.lean
+
+All 15 new modules compiled successfully.
+Leading30 has an unused-variable linter warning for he.
+The following lines are the axiom reports from the successful compilations.
+
+'Dyadic30.splitTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.twoRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.sizeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.firstBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.exactBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcceptedH1.OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcceptedH2.OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.largeExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.sevenTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.infiniteTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.bothFamilies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.oddProgression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.evenProgression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.extendSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.prescribedWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Mersenne.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Mersenne.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Mersenne.primeFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.lowSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Mersenne.eightyOneLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Mersenne.compositeFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Bits.firstLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Bits.prefixTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Bits.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Bits.oneBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.Bits.twoBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Independent Python checks
+Rows, comparisons, odd comparisons 97 7759 4111
+Digit-sum comparisons 1552
+Survives these filters 261633 73
+Survives these filters 4192257 89
+Passed 21 frontier tests 68 9 110
+Passed 21 frontier tests 132 24 64

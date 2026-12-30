@@ -1,5 +1,9 @@
 # A347928 coefficient descent
 
+**[30 December update and reproduction instructions](Progress30.md)** · Both parities, the binary coefficient criterion and infinite families. The conjecture is still open.
+
+## 29 December results
+
 Research log for broniu155, 29 December 2026. [Research Open](https://lefttosolve.com/p/oeis-a347928). The conjecture remains open. This is a local Lean verification of an unconditional descent and a conditional reduction. No new platform certificate or accepted root solution is claimed.
 
 ## Mathematical contribution
