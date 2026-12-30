@@ -39,7 +39,15 @@ The [selection review](review.md) records the weighted comparison, alternative r
 
 The independent [probe](probe.py) checked 97 rows, 7,759 two-row comparisons, and 1,552 digit-sum comparisons. It checked the first 21 members of each progression against the frontier cubic, with a separate small-index check of the grouped computation. All 42 satisfy that necessary condition. This finite test has no role in the Lean proofs.
 
-The bottleneck is concrete. The pairs (n,p) = (261633,73) and (4192257,89) from earlier project notes pass the derivative, cubic and digit-sum tests. No nontrivial split even satisfies p ∣ 2ᵏ+2r−1 for them. These pairs illustrate limits of this route. They are not counterexamples. Next investigate the first correction above the digit-sum degree for n = B(B−1)+1. The top split has 2r−1 = (B−1)². Replacing the vanishing first term by the i = ε+2 term in the expansion is a concrete next calculation. A uniform argument must control cancellation with the contribution from i = ε.
+The bottleneck is concrete. The pairs (n,p) = (261633,73) and (4192257,89) from earlier project notes pass the derivative, cubic and digit-sum tests. No nontrivial split even satisfies p ∣ 2ᵏ+2r−1 for them. These pairs illustrate limits of this route. They are not counterexamples. A further Lean check changes the next step.
+
+## A proven obstruction to low-degree searches
+
+[Gap30.lean](Gap30.lean) proves that whenever 2ᵏ < 2n, n < 2ᵏ and Q = pᵉ divides 2n−2ᵏ−1 for an odd prime p, **every coefficient of Pₙ below Q vanishes modulo p**. Apply the earlier trace lemma at b = 2n−2ᵏ and u = 1. The trace is zero since b < 2ᵏ. Frobenius then transfers the zero through degree Q−1.
+
+At n = B(B−1)+1 with B = 2^K > 1 and 2ᵏ = B², the divisor is (B−1)². For every odd prime p dividing B−1 the gap extends through degree p²−1. The following arithmetic specializations follow from the general Lean theorem. Separate large-numeral checks hit Lean's recursion limit. No coefficient below 5,329 can clear 73 at row 261633. None below 7,921 can clear 89 at row 4192257. A search at the first correction to the digit sum would be futile here.
+
+Next compute the Frobenius correction starting at Q. In Fᵇ = F·(F^Q)^((b−1)/Q), the first new term involves the shifted row n−Q. The constant term of that row vanishes when n > Q, so the search may need several more degrees. A separate option is a high-degree witness using the reversed row.
 
 ## Reproduction and credit
 

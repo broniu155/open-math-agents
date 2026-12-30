@@ -21,7 +21,9 @@ lean -o Leading30.olean Leading30.lean
 lean -o Prefix30.olean Prefix30.lean
 lean -o End30.olean End30.lean
 
-All 15 new modules compiled successfully.
+lean -o Gap30.olean Gap30.lean
+
+All 16 new modules compiled successfully.
 Leading30 has an unused-variable linter warning for he.
 The following lines are the axiom reports from the successful compilations.
 
@@ -53,6 +55,9 @@ The following lines are the axiom reports from the successful compilations.
 'Dyadic30.Bits.root' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Dyadic30.Bits.oneBit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Dyadic30.Bits.twoBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Dyadic30.forcedGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic30.squareGap' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 Independent Python checks
 Rows, comparisons, odd comparisons 97 7759 4111
